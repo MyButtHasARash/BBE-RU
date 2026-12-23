@@ -4,7 +4,7 @@
 
 ## Установка
 
-1. Установите полную версию BetterBepInEx 2.0.1 или новее. В предварительной версии 2.0.1 поддержки языков ещё нет.
+1. Установите полную версию BetterBepInEx 2.0.1 или новее.
 2. Скачайте zip из [релизов](https://github.com/JoelHauser/BBE-RU/releases) и распакуйте его в папку SPT.
 3. Запустите игру. Язык выбирается сам; изменить его можно в настройках BetterBepInEx: «Общие» → «Язык».
 
@@ -20,4 +20,4 @@
 
 ---
 
-**English:** Russian language add-on for [BetterBepInEx](https://github.com/JoelHauser/BetterBepInEx) on SPT 5.0. Needs the full BetterBepInEx 2.0.1 or later; the 2.0.1 pre-release has no language support yet. Unzip into your SPT folder. Translation by [zzzzNIKOzzzz](https://github.com/zzzzNIKOzzzz); the last lines of `ru.txt` were added later and still need a check by a Russian speaker.
+**English:** Russian language add-on for [BetterBepInEx](https://github.com/JoelHauser/BetterBepInEx) on SPT 5.0. Needs the full BetterBepInEx 2.0.1 or later. Unzip into your SPT folder. Translation by [zzzzNIKOzzzz](https://github.com/zzzzNIKOzzzz); the last lines of `ru.txt` were added later and still need a check by a Russian speaker.

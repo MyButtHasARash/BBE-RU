@@ -1,0 +1,490 @@
+# BetterBepInEx: Russian. Translation by zzzzNIKOzzzz, https://github.com/zzzzNIKOzzzz/BetterBepInExRU
+# Each "en:" line is the menu's own text: leave it as it is. Change only the "tr:" line under it.
+# Keep {0}, {1} in the translation: the menu puts numbers and names there.
+# A "|" separates the forms for 1, 2-4 and 5+ (настройка|настройки|настроек).
+# Anything not listed here stays in English. Save the file as UTF-8.
+
+language: Русский
+code: ru
+
+en: Mod Settings
+tr: Настройки модов
+
+en: Search every setting   Ctrl+F
+tr: Поиск по всем настройкам   Ctrl+F
+
+en: Filter mods
+tr: Фильтр модов
+
+en: Close (F12)
+tr: Закрыть (F12)
+
+en: Clear
+tr: Очистить
+
+en: Undo
+tr: Отменить
+
+en: Redo
+tr: Повторить
+
+en: Nothing to undo
+tr: Нечего отменять
+
+en: Nothing to redo
+tr: Нечего повторять
+
+en: Undo {0}  (Ctrl+Z)
+tr: Отменить {0}  (Ctrl+Z)
+
+en: Redo {0}  (Ctrl+Y)
+tr: Повторить {0}  (Ctrl+Y)
+
+en: Undid {0}.
+tr: Отменено: {0}.
+
+en: Redid {0}.
+tr: Повторено: {0}.
+
+en: Show advanced
+tr: Показать расширенные
+
+en: List the settings, and the mods, that their authors mark as advanced or hide from the menu. They are tagged where they appear. Search always finds them.
+tr: Показывать настройки и моды, которые авторы скрыли или пометили как расширенные. Они помечаются там, где появляются. Поиск всегда находит расширенные настройки.
+
+en: Changed settings
+tr: Изменённые настройки
+
+en: Keybinds
+tr: Клавиши
+
+en: FAVORITES
+tr: ИЗБРАННЫЕ
+
+en: MODS
+tr: МОДЫ
+
+en: Changed only
+tr: Только изменённые
+
+en: All
+tr: Все
+
+en: Hide hidden mods
+tr: Скрыть скрытые моды
+
+en: Show hidden mods
+tr: Показать скрытые моды
+
+en: No mod has a changed setting.
+tr: Нет модов с изменёнными настройками.
+
+en: No mod matches.
+tr: Нет подходящих модов.
+
+en: OTHER
+tr: ДРУГИЕ
+
+en: mods
+tr: модов
+
+en: settings
+tr: настроек
+
+en: changed
+tr: изменено
+
+en: Not bound
+tr: Не назначено
+
+en: Press a key or combination...   Esc cancels
+tr: Нажмите клавишу или комбинацию...   Esc — отмена
+
+en: Click, then press the key or combination to bind
+tr: Кликните, затем нажмите клавишу или комбинацию для назначения
+
+en: Unbind
+tr: Снять привязку
+
+en: Kept {0}.
+tr: Сохранено: {0}.
+
+en: {0} is now {1}.
+tr: {0} теперь {1}.
+
+en: {0} is not one of the keys {1} accepts.
+tr: {0} не входит в список клавиш, принимаемых для {1}.
+
+en: Left mouse
+tr: Левая мышь
+
+en: Right mouse
+tr: Правая мышь
+
+en: Middle mouse
+tr: Средняя мышь
+
+en: Up
+tr: Вверх
+
+en: Down
+tr: Вниз
+
+en: Left
+tr: Влево
+
+en: Right
+tr: Вправо
+
+en: Mouse {0}
+tr: Мышь {0}
+
+en: Click to change the color
+tr: Кликните, чтобы изменить цвет
+
+en: Click to close
+tr: Кликните, чтобы закрыть
+
+en: "{0}" is not a valid value for {1}.
+tr: "{0}" — недопустимое значение для {1}.
+
+en: Use the new menu
+tr: Использовать новое меню
+
+en: Show this menu when F12 is pressed. Off brings back the stock menu straight away.
+tr: Показывать это меню при нажатии F12. Выключение сразу возвращает стандартное меню.
+
+en: Hold the player still while open
+tr: Удерживать игрока на месте при открытом меню
+
+en: In raid, stop the player moving and the camera turning while the menu is open, the way the inventory does. The stock menu lets both through.
+tr: В рейде не давать игроку двигаться и камере вращаться, пока меню открыто, как в инвентаре. Стандартное меню этого не делает.
+
+en: Click outside to keep playing
+tr: Клик вне меню для продолжения игры
+
+en: Clicking outside the menu fades it and gives the game your mouse and keys back, so you can move around with it open. Click the menu to use it again; F12 still closes it. Off keeps the menu in front until you close it.
+tr: Клик вне меню делает его полупрозрачным и возвращает игре мышь и клавиши, чтобы можно было двигаться с открытым меню. Кликните по меню, чтобы снова его использовать; F12 по-прежнему закрывает. Выключение оставляет меню на переднем плане, пока вы его не закроете.
+
+en: Opacity in the background
+tr: Прозрачность в фоне
+
+en: How see-through the menu is after clicking outside it. 1 is solid.
+tr: Насколько прозрачно меню после клика вне его. 1 — полностью непрозрачно.
+
+en: Dim the game behind the menu
+tr: Затемнять игру за меню
+
+en: Darken the screen behind the menu.
+tr: Затемнять экран за меню.
+
+en: Ignore F13 when binding keys
+tr: Игнорировать F13 при назначении клавиш
+
+en: Leave F13 out when you set a keybind. Overlays and tools such as NVIDIA FrameView, Steam or Discord can send fake F13 presses, which got bound instead of the key you pressed. Turn off if your keyboard has a real F13 key you want to bind.
+tr: Не учитывать F13 при назначении клавиш. Оверлеи и программы вроде NVIDIA FrameView, Steam или Discord могут посылать ложные нажатия F13, которые назначались вместо нужной клавиши. Отключите, если на клавиатуре есть настоящая клавиша F13, которую вы хотите назначить.
+
+en: Show descriptions under settings
+tr: Показывать описания под настройками
+
+en: Print each setting's description under its name. Off shows it when you hover the name instead.
+tr: Выводить описание каждой настройки под её названием. При выключении описание показывается при наведении на название.
+
+en: Theme
+tr: Тема
+
+en: The menu's colours. Black suits OLED screens; High contrast is easiest to read.
+tr: Цвета меню. Чёрная подходит для OLED-экранов; Высококонтрастная — самая читаемая.
+
+en: Accent color
+tr: Акцентный цвет
+
+en: The colour of switches, sliders, badges and the selected mod. EFT's tan by default.
+tr: Цвет переключателей, ползунков, значков и выбранного мода. По умолчанию — бежевый цвет EFT.
+
+en: Category header color
+tr: Цвет заголовков категорий
+
+en: The colour of the headings that divide a mod's settings into categories, so you can tell at a glance which category you are in.
+tr: Цвет заголовков, разделяющих настройки мода на категории, чтобы сразу было видно, в какой категории вы находитесь.
+
+en: Text size
+tr: Размер текста
+
+en: Size of the text, on top of Menu scale: bigger text in the same window, or smaller.
+tr: Размер текста поверх масштаба меню: крупнее в том же окне или мельче.
+
+en: Compact rows
+tr: Компактные строки
+
+en: Less space around each setting, so more fit on screen.
+tr: Меньше места вокруг каждой настройки, чтобы больше помещалось на экране.
+
+en: Menu scale
+tr: Масштаб меню
+
+en: Size of the menu text and controls. 1 is the normal size for your screen.
+tr: Размер текста и элементов управления меню. 1 — обычный размер для вашего экрана.
+
+en: Scale with screen resolution
+tr: Масштабировать под разрешение экрана
+
+en: Size the menu for your resolution, so it reads the same at 1080p, 1440p, ultrawide and 4K. Off draws it at 1080p size on any screen.
+tr: Подбирать размер меню под ваше разрешение, чтобы оно одинаково читалось на 1080p, 1440p, ultrawide и 4K. Выключение рисует его в размере 1080p на любом экране.
+
+en: Font
+tr: Шрифт
+
+en: The menu's font. Tarkov is EFT's own, if the game has it loaded; the others come with Windows. A font that can't be found falls back to Default. If the menu text disappears, set this back to Default in BepInEx\config\com.mybutthasarash.betterbepinex.cfg.
+tr: Шрифт меню. Tarkov — собственный шрифт EFT, если игра его загрузила; остальные входят в Windows. Если шрифт не найден, используется Default. Если текст меню исчез, верните Default в BepInEx\config\com.mybutthasarash.betterbepinex.cfg.
+
+en: Reset window position
+tr: Сбросить позицию окна
+
+en: Put the menu back in the middle of the screen at its default size.
+tr: Вернуть меню в центр экрана с размером по умолчанию.
+
+en: Sort mods by
+tr: Сортировать моды по
+
+en: The order of the mods list. Recently opened puts the mods you opened last at the top, the next time the menu opens. Author groups each author's mods under their name.
+tr: Порядок списка модов. «Недавно открытые» помещает последние открытые моды наверх при следующем открытии меню. «Автор» группирует моды каждого автора под его именем.
+
+en: Default
+tr: По умолчанию
+
+en: Tarkov (Bender)
+tr: Тарков (Bender)
+
+en: Dark
+tr: Тёмная
+
+en: Black (OLED)
+tr: Чёрная (OLED)
+
+en: High contrast
+tr: Высококонтрастная
+
+en: Grey
+tr: Серая
+
+en: Tan
+tr: Бежевая
+
+en: Name
+tr: Имя
+
+en: Most changed
+tr: Больше всего изменений
+
+en: Most settings
+tr: Больше всего настроек
+
+en: Recently opened
+tr: Недавно открытые
+
+en: Author
+tr: Автор
+
+en: Reset
+tr: Сбросить
+
+en: General
+tr: Общие
+
+en: Look
+tr: Внешний вид
+
+en: Mods list
+tr: Список модов
+
+en: HIDDEN
+tr: СКРЫТО
+
+en: The mod's author keeps this setting off the menu, often to work around a conflict or another problem. Change it only if the author tells you to.
+tr: Автор мода скрыл эту настройку из меню, обычно чтобы обойти конфликт или другую проблему. Меняйте её только если автор вам сказал.
+
+en: The author keeps these off the menu, often to fix a conflict or another problem. They show here because Show advanced is on. Change one only if the author tells you to.
+tr: Автор скрыл эти настройки из меню, обычно чтобы исправить конфликт или другую проблему. Они показаны, потому что включено «Показать расширенные». Меняйте их только если автор вам сказал.
+
+en: Changed
+tr: Изменённые
+
+en: Favorite
+tr: В избранном
+
+en: Listed under Favorites at the top of the mods list. Click to remove it.
+tr: Показан в разделе «Избранные» вверху списка модов. Кликните, чтобы убрать.
+
+en: Add to favorites
+tr: В избранное
+
+en: List this mod under Favorites at the top of the mods list
+tr: Показать этот мод в разделе «Избранные» вверху списка модов
+
+en: Website
+tr: Сайт
+
+en: Open this mod's website
+tr: Открыть сайт этого мода
+
+en: Search this mod
+tr: Поиск в этом моде
+
+en: advanced
+tr: расширенных
+
+en: Settings this list leaves out. Click to turn on Show advanced.
+tr: Настройки, которые этот список не показывает. Кликните, чтобы включить «Показать расширенные».
+
+en: Reset mod
+tr: Сбросить мод
+
+en: reset {0}
+tr: сброс {0}
+
+en: This mod has no settings to change. It is listed so you can see everything that is loaded.
+tr: У этого мода нет настроек для изменения. Он показан, чтобы вы видели всё загруженное.
+
+en: No setting in this mod matches the search.
+tr: В этом моде нет настроек, подходящих под поиск.
+
+en: Nothing here matches the filter.
+tr: Здесь нет ничего, подходящего под фильтр.
+
+en: This mod's author hides all of its settings or marks them advanced. Turn on Show advanced, at the top of the menu, to see them.
+tr: Автор этого мода скрыл все его настройки или пометил их как расширенные. Включите «Показать расширенные» вверху меню, чтобы увидеть их.
+
+en: Search results
+tr: Результаты поиска
+
+en: Nothing matches. Every word has to appear in a mod's name, a setting's name, its section or its description.
+tr: Ничего не найдено. Каждое слово должно встречаться в названии мода, настройки, её раздела или описания.
+
+en: Every setting that is not at its default, across all mods.
+tr: Все настройки, отличающиеся от значений по умолчанию, по всем модам.
+
+en: Reset all
+tr: Сбросить всё
+
+en: reset every mod
+tr: сброс всех модов
+
+en: Every setting is at its default.
+tr: Все настройки на значениях по умолчанию.
+
+en: Every key bound by a mod. No two settings share a key.
+tr: Все клавиши, назначенные модами. Ни одна клавиша не используется дважды.
+
+en: Every key bound by a mod. Keys that more than one setting uses come first; every mod bound to one reacts to it.
+tr: Все клавиши, назначенные модами. Сначала идут клавиши, используемые несколькими настройками; каждый мод, привязанный к такой клавише, реагирует на неё.
+
+en: No mod has a keybind setting.
+tr: Ни у одного мода нет настроек клавиш.
+
+en: Back to {0}
+tr: Вернуть к {0}
+
+en: This setting failed to draw. The BepInEx log has the error.
+tr: Не удалось отрисовать эту настройку. Ошибка в логе BepInEx.
+
+en: ADVANCED
+tr: РАСШИРЕННОЕ
+
+en: READ ONLY
+tr: ТОЛЬКО ЧТЕНИЕ
+
+en: Same key as {0} › {1}
+tr: Та же клавиша, что в {0} › {1}
+
+en: (+{0} more)
+tr: (+{0} ещё)
+
+en: Open the Keybinds page
+tr: Открыть страницу «Клавиши»
+
+en: nothing
+tr: ничего
+
+en: empty
+tr: пусто
+
+en: on
+tr: вкл
+
+en: off
+tr: выкл
+
+# ---- Not in BetterBepInExRU: added later, please check these ----
+
+en: Language
+tr: Язык
+
+en: The menu's language, from the language add-ons you have installed. Auto uses the one you installed. Restart the game to see a change. Other mods' settings stay in the language their authors wrote.
+tr: Язык меню из установленных языковых дополнений. Auto использует установленное дополнение. Чтобы увидеть изменение, перезапустите игру. Настройки других модов остаются на языке их авторов.
+
+en: {0} settings
+tr: {0} настройка|{0} настройки|{0} настроек
+
+en: in {0} mods
+tr: в {0} моде|в {0} модах|в {0} модах
+
+en: used by {0} settings
+tr: используется в {0} настройке|используется в {0} настройках|используется в {0} настройках
+
+en: No setting matches.
+tr: Нет подходящих настроек.
+
+en: Reset {0}. Ctrl+Z undoes it.
+tr: Сброшено: {0}. Ctrl+Z отменяет.
+
+en: HIDDEN BY THE MOD'S AUTHOR
+tr: СКРЫТО АВТОРОМ МОДА
+
+en: (none)
+tr: (нет)
+
+en: (empty)
+tr: (пусто)
+
+en: Screenshot
+tr: Скриншот
+
+en: Save a picture of this mod's settings and copy it, ready to paste into Discord
+tr: Сохранить изображение настроек этого мода и скопировать его, чтобы вставить в Discord
+
+en: No screenshot: {0}.
+tr: Скриншот не сделан: {0}.
+
+en: nothing was saved
+tr: ничего не сохранено
+
+en: it could not be drawn (the BepInEx log has the error)
+tr: не удалось отрисовать (ошибка в логе BepInEx)
+
+en: it could not be drawn offscreen
+tr: не удалось отрисовать вне экрана
+
+en: it could not be saved (the BepInEx log has the error)
+tr: не удалось сохранить (ошибка в логе BepInEx)
+
+en: Saved as {0} pictures in {1}, opened for you.
+tr: Сохранено изображений: {0}, в папке {1}. Папка открыта.
+
+en: Screenshot copied: paste it with Ctrl+V. Also saved in {0}.
+tr: Скриншот скопирован: вставьте его через Ctrl+V. Также сохранён в {0}.
+
+en: Screenshot saved in {0}.
+tr: Скриншот сохранён в {0}.
+
+en: all at their defaults.
+tr: все по умолчанию.
+
+en: {0} changed from default (marked with a bar).
+tr: изменено: {0} (отмечены полосой).
+
+en: {0} advanced not shown.
+tr: Расширенных не показано: {0}.
+
+en: Default: {0}
+tr: По умолчанию: {0}
